@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Glow Glamour Website</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <link rel="stylesheet" href="./style.css">
+
+    <style>
+        .submit-btn {
+    display: inline-block;
+    padding: 10px 50px;
+    background-color: rgb(24, 165, 221);
+    color: white;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    font-size: 16px; 
+    border-radius: 5px; 
+    transition: background-color 0.3s ease; 
+}
+
+.submit-btn:hover {
+    background-color: black; /* Change color on hover */
+    color: aliceblue;
+}
+
+.submit-btn1 {
+    display: inline-block;
+    padding: 10px 215px;
+    background-color: darkcyan;
+    color: white;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    font-size: 16px; 
+    border-radius: 5px; 
+    transition: background-color 0.3s ease; 
+}
+.submit-btn1:hover {
+    background-color: black;
+    color: aliceblue;
+}
+</style>
+
+</head>
+
+<body>
+    <a href="home.html"></a>
+    <div class="container">
+        <nav class="navbar">
+            <h3 class="logo"><img src="images/images (16).jpeg" alt="logo" width="10%" height="10%"><i>GlowGlamour</i></h3>
+            <ul class="nav-links">
+                <li class="active"><a href="home.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li class="btn"><a href="join.html">Join Now</a></li>
+            </ul>
+            <img src="images/icons8-menu-48.png" alt="menu" class="menu-btn">
+        </nav>
+    </div>
+    <header id="contact">
+        <div class="header-content" style="color: black;">
+            <h1 style="color: whitesmoke; background-color: rgb(175, 39, 84); font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">Contact us</h1>
+            <div class="line"></div>
+            <h1 style="color: whitesmoke; background-color: rgb(175, 39, 84); font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">GlowGlamour Makeup</h1>
+            <a href="shop.html" class="btn">Shop Now</a> <a href="#view-now" class="btn-view">View Now</a>
+        </div>
+    </header>
+    <div class="container-contact" style="background-color: darkcyan; color: aliceblue;" id="view-now">
+        <h1 style="text-align: center;">Contact Us</h1>
+        <div class="contact-form">
+            <form action="submit.php" method="post">
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <input type="text" name="subject" placeholder="Subject" required>
+                <textarea name="message" placeholder="Your Message" required></textarea>
+                <a href="submit.html" class="submit-btn">Submit Now</a>
+            </form>
+        </div>
+        <div class="contact-info">
+            <h2 style="text-align: center;">Contact Information</h2>
+            <p>Email: <a href="mailto:info@glowglamour.com" style="color: aliceblue;">info@glowglamour.com</a></p>
+            <p>Phone: +1234567890</p>
+            <p>Address: 123 Beauty Lane, Glam City, Glowland</p>
+        </div>
+        <div class="faq">
+            <h2 style="text-align: center;">FAQs</h2>
+            <ul>
+                <li>
+                    <h3 style="color: aliceblue;">What are your store hours?</h3>
+                    <p>Our store hours are from Monday to Friday, 9:00 AM to 8:00 PM, and Saturday to Sunday, 10:00 AM to 6:00 PM.</p>
+                </li>
+                <li>
+                    <h3 style="color: aliceblue;">How can I track my order?</h3>
+                    <p>You can track your order by logging into your account and visiting the order history section.</p>
+                </li>
+                <li>
+                    <h3 style="color: aliceblue;">Do you offer international shipping?</h3>
+                    <p>Yes, we offer international shipping. Shipping costs and delivery times vary based on the destination.</p>
+                </li>
+                <!-- Add more FAQs as needed -->
+            </ul>
+        </div>
+    </div>
+    <br>
+    <header id="contact-last">
+        <div style="background-color: rgb(219, 160, 180);">
+            <h2 style="color: black;">Join Our Beauty Community</h2>
+            <p style="color: black;">Get exclusive access to makeup tutorials, beauty tips, and product recommendations.</p>
+            <form action="#" method="POST">
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email Address" required>
+                <select name="interest" required>
+                    <option value="" disabled selected>Select Your Interest</option>
+                    <option value="Purchasing Makeup Products">Purchasing Makeup Products</option>
+                    <option value="Puschase Eyeliner">Puschase Eyeliner</option>
+                    <option value="Makeup Tutorials">Makeup Tutorials</option>
+                    <option value="Beauty Tips">Beauty Tips</option>
+                    <option value="Product Reviews">Product Reviews</option>
+                    <option value="Latest Trends">Latest Trends</option>
+                </select>
+                <a href="joincommunity.html" class="submit-btn1">Join Now</a>
+            </form>
+        </div>
+    </header>
+
+    <footer>
+        <div class="container">
+            <div class="footer-left">
+                <h3>Contact Us</h3>
+                <p style="color: rgba(240, 248, 255, 0.788);">Email: support@glowglamour.com</p>
+                <p style="color: rgba(240, 248, 255, 0.788);">Phone: +1234567890</p>
+                <p style="color: rgba(240, 248, 255, 0.788);">Address: 123 Beauty Lane, Glam City, Glowland</p>
+            </div>
+            <div class="footer-center">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-right">
+                <h3>Subscribe for Beauty Tips & Exclusive News</h3>
+                <form action="#" method="post">
+                    <input type="email" name="email" placeholder="Enter your email">
+                    <a href="subscribehome.html" class="subscribe-button" style="background-color: rgb(14, 131, 177); color: aliceblue;">Subscribe</a>
+                </form>
+            </div>
+        </div>
+        <br>
+        <div class="footer-logos">
+            <img src="images/logo links.png" alt="Beauty Glow Logo" style="height: 50px;">
+        </div>
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,718 @@
+a{
+    color: white;
+    text-decoration: none;
+}
+ul {
+    list-style: none;
+}
+
+.navbar {
+    background-color: purple;
+    height: 70px;
+    width: 100px;
+}
+.container {
+    width: 80%;
+    margin: 0 auto;
+}
+.navbar{
+    position: absolute;
+    top: auto;
+    left: 0;
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    padding: 20px;
+    color: whitesmoke;
+}
+.nav-links{
+    display: flex;
+    align-items: center;
+}
+.nav-links li{
+    margin: 0 30px;  
+}
+header {
+    width: 100vw;
+    height: 100vh;
+    background-image: url(./images/download\ \(1\).jpeg);
+    background-position: bottom;
+    background-size: cover;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+.header-content{
+    margin-bottom: 150px;
+    color: whitesmoke;
+    text-align: center;
+}
+.header-content h2{
+    font-size: 4vmin;
+    color: whitesmoke;
+}
+.line{
+    width: 150px;
+    height: 6px;
+    background-color: rgb(221, 156, 178);
+    margin: 10px auto;
+    border-radius: 5px;
+}
+.sec-line{
+    width: 250px;
+    height: 5px;
+    background-color: rgb(221, 156, 178);
+    margin: 10px auto;
+    border-radius: 5px;
+}
+.header-content h1{
+    font-size: 4vmin;
+    margin-top: 50px;
+    margin-bottom: 30px;
+    background-color: rgb(109, 18, 48);
+}
+.btn{
+    padding: 8px 15px;
+    background-color: black;
+    border-radius: 30px;
+    color: whitesmoke;
+}
+.btn-view{
+    padding: 8px 15px;
+    background-color: purple;
+    border-radius: 30px;
+    color: whitesmoke;
+}
+.menu-btn{
+    position: absolute;
+    top: 30px;
+    right: 20px;
+    width: 20px;
+    cursor: pointer;
+}
+section{
+    width: 80%;
+    margin: 80px auto;
+}
+.title{
+    text-align: center;
+    font-size: 4vmin;
+    color: purple;
+}
+.row{
+    display: flex;
+    align-items: center;
+    width:95%;
+    justify-content: space-between;
+    background-color: purple;
+}
+.row .col img{
+    width:95%;
+}
+.service .row {
+    margin-top: 50px;
+}
+h4{
+    color: pink;
+}
+p{
+    color: whitesmoke;
+}
+.explore {
+    width: 100%;
+    height: 100vh;
+    background-image: url(images/images\ \(8\).jpeg);
+    background-position: center;background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+}
+.makeover{
+    width: 60%;
+    padding: 50px;
+    color: black;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+.makeover h1{
+    font-size: 8vmin;
+    margin: 50px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.makeover p{
+    color: rgb(255, 255, 255);
+}
+.makeover .btn{
+    margin-top: 40px;
+}
+
+
+/* team-categories */
+.title-categories{
+    text-align: center;
+    font-size: 4vmin;
+    color: black;
+}
+.title-categories h1{
+    font-size: 8vmin;
+    margin: 50px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: purple;
+}
+.line-team{
+    width: 150px;
+    height: 6px;
+    background-color: rgb(221, 156, 178);
+    margin: 10px auto;
+    border-radius: 5px;
+}
+.row1{
+    display: flex;
+    text-align: center;
+    align-items: center;
+    width:90%;
+    height:20%;
+    justify-content: space-between;
+    background-color: purple;
+}
+.row1 .col1 img{
+    width:95%;
+}
+.team-categories .row1 {
+    margin-top: 50px;
+}
+.row2{
+    display: flex;
+    align-items: center;
+    width:95%;
+    height:20%;
+    justify-content: space-between;
+    background-color: purple;
+    text-align: center;
+}
+.row2 .col2 img{
+    width:95%;
+}
+.team-categories .row2 {
+    margin-top: 95px;
+}
+
+.title-categories h2{
+    font-size: 8vmin;
+    margin: 20;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: purple;
+}
+
+footer {
+    background-color: #333;
+    color: #fff;
+    padding: 50px 0;
+}
+
+.container {
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-left,
+.footer-center,
+.footer-right {
+    flex: 1;
+}
+
+.footer-center ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.footer-center ul li {
+    margin-bottom: 10px;
+}
+
+.footer-center ul li a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.footer-right form input[type="email"] {
+    padding: 10px;
+    width: 70%;
+    border: none;
+    border-radius: 5px 0 0 5px;
+}
+
+.footer-right form button {
+    padding: 10px;
+    background-color: #fff;
+    border: none;
+    border-radius: 0 5px 5px 0;
+    cursor: pointer;
+}
+.footer-logos {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.footer-logos img {
+    width: 150px;
+    margin: 0 10px;
+}
+#about{
+    width: 100vw;
+    height: 190vh;
+    background-image: url(./images/images\ \(6\).jpeg);
+    background-position: bottom;
+    background-size: cover;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+#contact {
+    width: 100vw;
+    height: 100vh;
+    background-image: url(./images/google\ map1.png);
+    background-position: bottom;
+    background-size: cover;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+.container-contact{
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+}
+/* contact form */
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.contact-form textarea {
+    height: 150px;
+}
+
+.contact-form button {
+    background-color: rgb(7, 98, 134);
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.contact-form button:hover {
+    background-color: rgb(7, 98, 134);
+}
+
+/*  contact information */
+.contact-info p {
+    margin-bottom: 10px;
+    color: aliceblue;
+    text-align: center;
+    justify-content: center;
+}
+
+.contact-info a {
+    color: rgb(7, 98, 134);
+    text-decoration: none;
+}
+
+.contact-info a:hover {
+    text-decoration: underline;
+}
+
+/* FAQ section */
+.faq ul {
+    list-style-type: none;
+    padding: 0;
+    text-align: center;
+    justify-content: center;
+}
+
+.faq li {
+    margin-bottom: 20px;
+}
+
+.faq h3 {
+    margin-bottom: 5px;
+    color: #487eb8;
+}
+
+.faq p {
+    margin-top: 5px;
+    color: aliceblue;
+}
+.container-corner-image {
+    display: flex; 
+    align-items: center; 
+}
+
+.container-corner-image img {
+    width: 50%; 
+    height: auto;
+    margin-right: 20px; 
+}
+
+.div-hp {
+    flex: 1;
+}
+#servicespage{
+    width: 100vw;
+    height: 100vh;
+    background-image: url(./images/best-makeup-brand-758x424.jpg);
+    background-position: bottom;
+    background-size: cover;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+#blogs {
+    width: 100vw;
+    height: 130vh;
+    background-image: url(./images/newblog.png);
+    background-position: bottom;
+    background-size: cover;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+} 
+
+#blogs-last {
+    width: 100%;
+    padding: 50px 20px; /* Adjust padding as needed */
+    background-image: url(./images/images\ \(6\).jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+#blogs-last form {
+    max-width: 500px; /* Adjust form width as needed */
+    margin: 0 auto; /* Center the form horizontally */
+
+}
+
+#blogs-last form input,
+#blogs-last form select,
+#blogs-last form button {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+#blogs-last form select {
+    appearance: none; /* Remove default select arrow */
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    background: url('arrow.png') no-repeat; /* Add custom select arrow */
+    background-position: right center;
+    background-size: 20px;
+}
+
+#blogs-last form button {
+    background-color: darkcyan;
+    color: #fff;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#blogs-last form button:hover {
+    background-color: black;
+}
+
+#services-last {
+    width: 100%;
+    padding: 50px 20px; /* Adjust padding as needed */
+    background-image: url(./images/images\ \(11\).jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+#services-last form {
+    max-width: 500px; /* Adjust form width as needed */
+    margin: 0 auto; /* Center the form horizontally */
+
+}
+
+#services-last form input,
+#services-last form select,
+#services-last form button {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+#services-last form select {
+    appearance: none; /* Remove default select arrow */
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    background: url('arrow.png') no-repeat; /* Add custom select arrow */
+    background-position: right center;
+    background-size: 20px;
+}
+
+#services-last form button {
+    background-color: darkcyan;
+    color: #fff;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#services-last form button:hover {
+    background-color: black;
+}
+
+#about-last {
+    width: 100%;
+    padding: 50px 20px;
+    background-image: url(./images/download\ \(1\).jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+#about-last form {
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+#about-last form input,
+#about-last form select,
+#about-last form a {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    display: block; /* Ensure a and input elements are block-level */
+}
+
+#about-last form select {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    background: url('arrow.png') no-repeat;
+    background-position: right center;
+    background-size: 20px;
+}
+
+#about-last form .submit-btn {
+    background-color: darkcyan;
+    color: #fff;
+    text-align: center;
+    text-decoration: none; /* Remove underline from the link */
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#about-last form .submit-btn:hover {
+    background-color: black;
+}
+
+
+.container-gallery{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.gallery {
+    flex: 1;
+    margin-right: 20px;
+}
+
+.video {
+    flex: 1;
+}
+
+.images {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.images img {
+    width: calc(33.33% - 10px);
+    margin: 5px;
+    border-radius: 5px;
+}
+
+.container-2 {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.videos2 {
+    display: flex;
+}
+
+.video2 {
+    margin-right: 20px;
+}
+
+.gallery-2 {
+    flex: 1;
+}
+
+.images-2 {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.images-2 img {
+    width: calc(33.33% - 10px);
+    margin: 5px;
+    border-radius: 5px;
+}
+
+
+.line-blog{
+    width: 150px;
+    height: 4px;
+    background-color: rgb(219, 17, 84);
+    margin: 10px auto;
+    border-radius: 5px;
+}
+
+/* blog */
+.container-gallery, .container-2 {
+    margin: 50px 0;
+}
+
+.gallery, .gallery-2 {
+    background-color: #f4f4f4;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+.gallery h2, .gallery-2 h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    background-color: skyblue;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.images, .images-2 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.images img, .images-2 img {
+    max-width: 30%;
+    border-radius: 5px;
+}
+
+.images p, .images-2 p {
+    width: 100%;
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* contact */
+
+#contact-last {
+    width: 100%;
+    padding: 50px 20px; /* Adjust padding as needed */
+    background-image: url(./images/images\ \(42\).jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+#contact-last form {
+    max-width: 500px; /* Adjust form width as needed */
+    margin: 0 auto; /* Center the form horizontally */
+
+}
+
+#contact-last form input,
+#contact-last form select,
+#contact-last form button {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+#contact-last form select {
+    appearance: none; /* Remove default select arrow */
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    background: url('arrow.png') no-repeat; /* Add custom select arrow */
+    background-position: right center;
+    background-size: 20px;
+}
+
+#contact-last form button {
+    background-color: darkcyan;
+    color: #fff;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#contact-last form button:hover {
+    background-color: black;
+}
+
+
+.subscribe-input,
+.subscribe-button {
+    width: 100%;
+    max-width: 300px; /* Adjust this max-width as needed */
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 5px;
+    border: none;
+}
+
+.subscribe-input {
+    border: 1px solid #ccc; /* Add border to the input */
+}
+
+.subscribe-button {
+    background-color: rgb(14, 131, 177);
+    color: aliceblue;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    border: none; /* Remove the default border */
+}
+
+.subscribe-button:hover {
+    background-color: darkblue;
+}

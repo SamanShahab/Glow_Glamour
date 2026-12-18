@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Purchase Foundation - Glow Glamour</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="./style.css">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f9fa;
+        }
+
+        header {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            text-align: center;
+            height: 100vh;
+            padding: 2rem;
+            background-color: #e9ecef;
+        }
+
+        .header-content h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: black;
+            background-color: white;
+        }
+
+        .header-content p {
+            font-size: 1.25rem;
+            margin-bottom: 2rem;
+            color: rgb(207, 62, 110);
+            background-color: aliceblue;
+        }
+
+        .header-content form {
+            max-width: 500px;
+            width: 100%;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            /* gap: 1rem; */
+        }
+
+        .header-content form input,
+        .header-content form button {
+            margin-bottom: 1rem;
+        }
+
+        .header-content form button {
+            width: 100%;
+            padding: 0.75rem;
+            background-color: #007bff;
+            color: #f8f9fa;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .header-content form button:hover {
+            background-color: #0056b3;
+        }
+
+        .message {
+            display: none;
+            margin-top: 1rem;
+            padding: 1rem;
+            background-color: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+            border-radius: 5px;
+        }
+
+        #purchase-now:checked ~ .message {
+            display: block;
+        }
+
+        #purchase-now {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <header id="purchase">
+        <div class="header-content">
+            <h1>Purchase Concealer</h1>
+            <div class="line"></div>
+            <p>Fill out the form below to complete your purchase.</p>
+            <form action="#" method="POST" onsubmit="event.preventDefault(); document.getElementById('purchase-now').checked = true;">
+                <input type="text" name="name" placeholder="Your Name" class="form-control" required>
+                <br>
+                <input type="email" name="email" placeholder="Your Email Address" class="form-control" required>
+                <br>
+                <input type="text" name="product" value="Perfect Cover Concealer" class="form-control" required readonly>
+                <br>
+                <button type="submit" class="btn btn-primary">Purchase Now</button>
+                <input type="checkbox" id="purchase-now">
+                <div class="message">
+                    Thank you for your purchase! You have successfully bought the Perfect Cover Concealer.
+                </div>
+            </form>
+        </div>
+    </header>
+</body>
+</html>
